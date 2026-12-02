@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Om oss — Pizzeria Maistro</title>
+  <meta name="description" content="Historien och filosofin bakom Pizzeria Maistro på Jönköpingsvägen 30a i Värnamo." />
+  <meta property="og:title" content="Om oss — Pizzeria Maistro" />
+  <meta property="og:description" content="Om Pizzeria Maistro på Jönköpingsvägen 30a i Värnamo." />
+  <meta property="og:image" content="https://tal3at10.github.io/pizzeria-maistro/assets/images/about1.jpg" />
+  <meta property="og:url" content="https://tal3at10.github.io/pizzeria-maistro/om-oss.html" />
+  <meta name="theme-color" content="#111111" />
+  <link rel="canonical" href="https://tal3at10.github.io/pizzeria-maistro/om-oss.html" />
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a href="index.html" class="nav-brand" aria-label="Startsida">
+      <img src="assets/images/logo.png" alt="Pizzeria Maistro" class="logo-contain logo-light-pill" />
+      <span class="nav-brand-title">MAISTRO VÄRNAMO</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="menu.html">Meny</a>
+      <a href="om-oss.html" class="active">Om oss</a>
+      <a href="catering.html">Catering</a>
+      <a href="hitta-hit.html">Hitta hit</a>
+    </div>
+    <div class="nav-actions">
+      <a href="menu.html" class="btn-nav-order">Beställ online</a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Meny">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main class="page-top">
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-tag">Värnamo · Småland</div>
+          <h1 class="section-title">Tid, hårt arbete & Värnamos godaste såser</h1>
+        </div>
+
+        <div class="about-grid-zigzag">
+          <div class="about-split">
+            <div class="about-photo">
+              <img src="assets/images/about1.jpg" alt="Filosofin — Pizzeria Maistro" />
+            </div>
+            <div class="about-text">
+              <div class="about-role">Filosofin</div>
+              <h2 class="about-name">Klassiska pizzor möter Italien & Crispy Chicken</h2>
+              <p>Vi lägger lika mycket kärlek på våra traditionella svenska kebabpizzor som på italienska mozzarella-klassiker och friterad kyckling med Fresh Garlic, Creamy Cheddar och Hot Chipotle.</p>
+            </div>
+          </div>
+
+          <div class="about-split reverse">
+            <div class="about-photo">
+              <img src="assets/images/about2.jpg" alt="Tryggt för alla — Pizzeria Maistro" />
+            </div>
+            <div class="about-text">
+              <div class="about-role">Tryggt för alla</div>
+              <h2 class="about-name">Veganskt, laktosfritt & glutenfritt utan krångel</h2>
+              <p>Alla sallader inkluderar hembakat bröd, och på vår beställningssida väljer kunden enkelt glutenfri botten, veganost eller laktosfri sås direkt i modulen.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <div>
+          <span style="font-family:var(--font-display);font-weight:900;font-size:18px;">MAISTRO VÄRNAMO</span>
+          <p style="font-size:13px;color:var(--ink-muted);margin-top:4px;"><span data-store-address>Jönköpingsvägen 30a</span>, 331 34 Värnamo</p>
+        </div>
+        <div style="display:flex;gap:18px;font-size:13px;font-weight:600;text-transform:uppercase;">
+          <a href="menu.html">Meny</a>
+          <a href="om-oss.html">Om oss</a>
+          <a href="catering.html">Catering</a>
+          <a href="hitta-hit.html">Hitta hit</a>
+        </div>
+      </div>
+      <div class="footer-copy">
+        &copy; 2026 Pizzeria Maistro.
+      </div>
+    </div>
+  </footer>
+
+  <script src="menu-data.js"></script>
+  <script src="store.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
